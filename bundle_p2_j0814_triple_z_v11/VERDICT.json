@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "bundle_revision": 11,
+  "candidate_id": "WISEA J081452.91+340029.1 / DESI 39632960101548185",
+  "ra_deg": 123.72049673031741,
+  "dec_deg": 34.00803512596729,
+  "impact_class": "A",
+  "evidence_grade": "E2",
+  "domain_tag": "OBJ",
+  "classification": "A \u00b7 E2 \u00b7 [OBJ]",
+  "verdict_code": "CANDIDATE_TRIPLE_REDSHIFT_ALIGNMENT",
+  "lensing_evidence_grade": "E1",
+  "benchmark_beaten": null,
+  "gates": {
+    "G1_foreground_dual_instrument_confirmed": true,
+    "G2_dual_background_oiii5007_and_sep": true,
+    "G3_multi_night_and_loo_persistence": true,
+    "G4_independent_sdss_confirmation": true,
+    "G5_matched_sky_and_adjacent_fiber_clean": true,
+    "G6_empirical_galaxy_and_shifted_z_controls": true,
+    "G7_honest_lensing_and_caveats_disclosed": true
+  },
+  "n_gates_passed": 7,
+  "n_gates_total": 7,
+  "falsifiable_claim": "WISEA J081452.91+340029.1 (DESI TARGETID 39632960101548185) shows a passive foreground galaxy at z=0.64872 (independently confirmed by SDSS eBOSS) with two superposed background emission-line patterns consistent with z_A=0.76978 ([O III] 5007 S/N=8.13) and z_B=0.79608 ([O III] 5007 S/N=6.99, velocity separation 4423.2 km/s). Both principal [O III] 5007 lines recur across 5/5 DESI observing groups (14/14 individual exposures positive at z_B 5007), and independent SDSS eBOSS spectroscopy supports the z_B 5007 wavelength at S/N=3.95 (with an open 3.57x SDSS-vs-DESI flux tension) while exceeding all matched DESI and SDSS sky-fiber and comparison-galaxy controls. System B fails a conservative three-transition cut (RR/FS empirical-MAD plus FastSpecFit and direct-continuum Hbeta >= 3s), an exploratory single-window [O II] rival at 8995.2 A remains to be excluded by spatially resolved spectroscopy, gravitational lensing remains unproven (E1; unresolved predicted Einstein radii 0.25 and 0.29 arcsec; benchmark_beaten=null), and CDS SIMBAD/VizieR and authenticated NASA ADS novelty clearance remain open pending post-outage refresh.",
+  "upgrade_to_E3": "Confirm or refute both background planes, test the exploratory 8995.2 A [O II] rival, and test gravitational lensing with spatially resolved integral-field spectroscopy (covering 6596-6602, 6694-6700, 8606, 8734, 8779, 8863, 8909, and 8988-8998 A to resolve spatial offsets, companion line ratios, and the 3.57x SDSS-vs-DESI flux tension) plus high-resolution space/AO imaging; refresh CDS SIMBAD/VizieR and authenticated NASA ADS Gate V0.",
+  "published_or_pushed": false
+}

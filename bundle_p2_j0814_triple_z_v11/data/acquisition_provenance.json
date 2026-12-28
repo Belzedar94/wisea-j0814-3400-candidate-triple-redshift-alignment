@@ -1,0 +1,284 @@
+{
+  "acquisition_utc": "2026-12-27T16:43:04Z",
+  "n_upstream_files": 39,
+  "upstream_receipts": [
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/sv1/dark/64/6412/coadd-sv1-dark-6412.fits",
+      "filename": "coadd-sv1-dark-6412.fits",
+      "bytes": 321085440,
+      "sha256": "4edd652d7342d8cf86ada87a5e8c7d38faa6cc5dad58fbe75e6dfa3f812ae996"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/healpix/sv1/dark/64/6412/redrock-sv1-dark-6412.fits",
+      "filename": "redrock-sv1-dark-6412.fits",
+      "bytes": 1964160,
+      "sha256": "94d673431cd1778d2bef45a8a7996278e9146175fc27dda31d74d0cbae10fc26"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/fastspecfit/iron/v4.0/healpix/sv1/dark/64/6412/fastspec-sv1-dark-6412.fits.gz",
+      "filename": "fastspec-sv1-dark-6412.fits.gz",
+      "bytes": 27934862,
+      "sha256": "d04eca7ab468ffd4a208b3ae6320d2c65f2fb9554ee782d02e5111a9e8f3e4b1"
+    },
+    {
+      "url": "https://astrosparcl.datalab.noirlab.edu/api/spectras/?include=sparcl_id,specid,targetid,wavelength,flux,ivar,model,mask,redshift&dataset_list=DESI-DR1&format=json",
+      "filename": "sparcl_target.json",
+      "sparcl_id": "ca00a427-880f-11ef-a958-525400f334e1",
+      "bytes": 637535,
+      "sha256": "6e71611eb781909801fda7c5da3495f6404f6f968577bef8a78623ddd5df992e"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210208/00075102/cframe-r1-00075102.fits.gz",
+      "filename": "cframe-r1-00075102.fits.gz",
+      "bytes": 57138961,
+      "sha256": "a4d3b60c76f16857b72d5c4b9e5116c0524c25263609bd934ffdb91af46e9897"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210208/00075102/cframe-z1-00075102.fits.gz",
+      "filename": "cframe-z1-00075102.fits.gz",
+      "bytes": 70541547,
+      "sha256": "77b61b9274707093e09849cee2f90c3048d57cf5d899878f71e1ba4b69bf2f64"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075615/cframe-r1-00075615.fits.gz",
+      "filename": "cframe-r1-00075615.fits.gz",
+      "bytes": 57059673,
+      "sha256": "6d781087a120690de0a450edbecc9e76060137c75953759bb5083d0db8d89acd"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075615/cframe-z1-00075615.fits.gz",
+      "filename": "cframe-z1-00075615.fits.gz",
+      "bytes": 70744503,
+      "sha256": "6fdba5f95e44a26d11d849e0f496712cc73fd7db32a023677f7e88a49cc5e163"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075616/cframe-r1-00075616.fits.gz",
+      "filename": "cframe-r1-00075616.fits.gz",
+      "bytes": 57110548,
+      "sha256": "368ef0c8c5894a49d3cf25cc9a66c29c64bcdb67017e539f2f2a1f70526ecf40"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075616/cframe-z1-00075616.fits.gz",
+      "filename": "cframe-z1-00075616.fits.gz",
+      "bytes": 70705335,
+      "sha256": "614f96e40a4ac7975058c4f1e8fe501edf430f0f86d796fa9c69d16dfa1bdc8e"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075617/cframe-r1-00075617.fits.gz",
+      "filename": "cframe-r1-00075617.fits.gz",
+      "bytes": 57119367,
+      "sha256": "418b6646c8dbe80b4bb0f72c106aa01ad3b8a57f319c4231d2a68c23f3c81e9d"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075617/cframe-z1-00075617.fits.gz",
+      "filename": "cframe-z1-00075617.fits.gz",
+      "bytes": 70742835,
+      "sha256": "63bc926ad7483c020f1403af6fd25578bf8b677e8ae143cfddafe6bcd6e388c0"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075618/cframe-r1-00075618.fits.gz",
+      "filename": "cframe-r1-00075618.fits.gz",
+      "bytes": 57098293,
+      "sha256": "2f56777ae1b87da77d8e4f22ce304f6242d490e2c421609023a33981fa7cc1c8"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075618/cframe-z1-00075618.fits.gz",
+      "filename": "cframe-z1-00075618.fits.gz",
+      "bytes": 70705191,
+      "sha256": "010e0b548c79a381759d11e9b20407d0cec2b54cc5ba538b4c623f7d28192bc7"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075619/cframe-r1-00075619.fits.gz",
+      "filename": "cframe-r1-00075619.fits.gz",
+      "bytes": 57080430,
+      "sha256": "dc15d790a2e84996e6584f4d60dfdd7f2523583b1312b57a5bce116338474d4b"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210212/00075619/cframe-z1-00075619.fits.gz",
+      "filename": "cframe-z1-00075619.fits.gz",
+      "bytes": 70741233,
+      "sha256": "3827da5b466c7abf0c9d391cadc15766cebe4ab91d156c15ff4376ba24830b82"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210305/00079430/cframe-r1-00079430.fits.gz",
+      "filename": "cframe-r1-00079430.fits.gz",
+      "bytes": 57158523,
+      "sha256": "e99eb2b4fea7dd32702972dc718ff9f22f40eecc80a5d97393c113fbebdfeb9a"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210305/00079430/cframe-z1-00079430.fits.gz",
+      "filename": "cframe-z1-00079430.fits.gz",
+      "bytes": 70663611,
+      "sha256": "b3d5cf31b6dd447fe249ad275ce556cdb677d149e49a642f204fa18515129562"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210305/00079431/cframe-r1-00079431.fits.gz",
+      "filename": "cframe-r1-00079431.fits.gz",
+      "bytes": 57238314,
+      "sha256": "93a9fae811eccb32b8ddddc5ad46bf006bac9c486487bde6f0e795931e0d7645"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210305/00079431/cframe-z1-00079431.fits.gz",
+      "filename": "cframe-z1-00079431.fits.gz",
+      "bytes": 70679603,
+      "sha256": "bd3b89e2cb9d21f7c38f6140de4d7b877c277dd6f642112eb02c6b9239dddb57"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210306/00079545/cframe-r1-00079545.fits.gz",
+      "filename": "cframe-r1-00079545.fits.gz",
+      "bytes": 57104325,
+      "sha256": "494deed9fd5af80201d8c0a595494a296fe7cffc9fc62f3300cd0311f61af3c0"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210306/00079545/cframe-z1-00079545.fits.gz",
+      "filename": "cframe-z1-00079545.fits.gz",
+      "bytes": 70669137,
+      "sha256": "d5d8577555aefa5ac135dc4b248faca247793dfd4c04875a161f1ae70e0c525e"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210306/00079546/cframe-r1-00079546.fits.gz",
+      "filename": "cframe-r1-00079546.fits.gz",
+      "bytes": 57077894,
+      "sha256": "2abff1ce1372b40140b4cba27ba6dee63f2b2029e8f4769ca5682f787f943399"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210306/00079546/cframe-z1-00079546.fits.gz",
+      "filename": "cframe-z1-00079546.fits.gz",
+      "bytes": 70629554,
+      "sha256": "8445a6c1281ceff4f5f6a379e622826d1d966fca2792364753c7febd37b52cdc"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079859/cframe-r1-00079859.fits.gz",
+      "filename": "cframe-r1-00079859.fits.gz",
+      "bytes": 57146392,
+      "sha256": "6708a8cc7967ddd912a2aea917d43af840ecd16d4730f2d59471e8e057681b47"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079859/cframe-z1-00079859.fits.gz",
+      "filename": "cframe-z1-00079859.fits.gz",
+      "bytes": 70633982,
+      "sha256": "0101b21125aadc83106a7932604145fe65282a88fe13853d55548be0fa5320f1"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079860/cframe-r1-00079860.fits.gz",
+      "filename": "cframe-r1-00079860.fits.gz",
+      "bytes": 57111888,
+      "sha256": "addc795a6d13035d538a04b6cf0f2d3fffd12c8cb0f3572fb6dd74f91c5ca7c9"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079860/cframe-z1-00079860.fits.gz",
+      "filename": "cframe-z1-00079860.fits.gz",
+      "bytes": 70634283,
+      "sha256": "34d75d90d30818092daec68addfe3c8d8cec3dbd9f1c91a31e2e104b21bec85f"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079861/cframe-r1-00079861.fits.gz",
+      "filename": "cframe-r1-00079861.fits.gz",
+      "bytes": 57074704,
+      "sha256": "08c9bcc9849644d9b66d6489c15cbd35b729349d370a4566f009f8c3e0df403c"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079861/cframe-z1-00079861.fits.gz",
+      "filename": "cframe-z1-00079861.fits.gz",
+      "bytes": 70592214,
+      "sha256": "c00c34d41ad0703d9e8be2cdeaa4c606fd3f6c2b9a26e33aabe2795ee955dde6"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079862/cframe-r1-00079862.fits.gz",
+      "filename": "cframe-r1-00079862.fits.gz",
+      "bytes": 57057188,
+      "sha256": "3082aac01afb5a98ac676b1e07c6d0235a4f87866cf7e41e89d2781c1acd4f80"
+    },
+    {
+      "url": "https://data.desi.lbl.gov/public/dr1/spectro/redux/iron/exposures/20210309/00079862/cframe-z1-00079862.fits.gz",
+      "filename": "cframe-z1-00079862.fits.gz",
+      "bytes": 70570280,
+      "sha256": "7d8b347f52bb5452cec74455acc2bba68c4da0ff8ab92eeb075ad4c89555627e"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/redux/v5_13_2/spectra/lite/9358/spec-9358-57749-0405.fits",
+      "filename": "spec-9358-57749-0405.fits",
+      "bytes": 218880,
+      "sha256": "fd0834c5606c870c71a93d1da785cb44e5e5c7febf3ebb6cbbbb2f737ed9f11f"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/redux/v5_13_2/9358/spPlate-9358-57749.fits",
+      "filename": "spPlate-9358-57749.fits",
+      "bytes": 111384000,
+      "sha256": "1443158ee61e51128f6000b9f130246e429f4c31bef30fbaf9e29391fe395994"
+    },
+    {
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/redux/v5_13_2/9358/v5_13_2/spZbest-9358-57749.fits",
+      "filename": "spZbest-9358-57749.fits",
+      "bytes": 38272320,
+      "sha256": "540cec1fc089ef81547816471327469b1c30542fdb9bbb2ec2b2687a254fc138"
+    },
+    {
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.72049673&dec=34.00803513&layer=ls-dr10&size=128&pixscale=0.262&bands=grz",
+      "filename": "ls_dr10_img.fits",
+      "bytes": 201600,
+      "sha256": "0715dd23f8f0e6f0e8f0850ff7ef076e503bdde697b306151cbb40bd7e07666e"
+    },
+    {
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.72049673&dec=34.00803513&layer=ls-dr10-model&size=128&pixscale=0.262&bands=grz",
+      "filename": "ls_dr10_mod.fits",
+      "bytes": 201600,
+      "sha256": "03b31467d9987a27b7a1e0bc69fb0d4e2a9e075ecf6b3070f4df26f2335ab3b4"
+    },
+    {
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.72049673&dec=34.00803513&layer=ls-dr10-resid&size=128&pixscale=0.262&bands=grz",
+      "filename": "ls_dr10_res.fits",
+      "bytes": 201600,
+      "sha256": "27d82aa7f1734ae91ae4cb4e9bf0f484e79ee004d60fa040db3c5e337b4c4d96"
+    },
+    {
+      "url": "https://www.legacysurvey.org/viewer/fits-cutout?ra=123.72049673&dec=34.00803513&layer=sdss&size=128&pixscale=0.262&bands=griz",
+      "filename": "sdss_img.fits",
+      "bytes": 201600,
+      "sha256": "099c16c12b7c4eb90aa2319cf9765754ff2d223e826609dd0fbd4e865eb59f36"
+    }
+  ],
+  "provenance_scope_note": "Offline verify_offline.py verifies exact byte lengths and SHA-256 digests of all 8 distributed compact sibling files under data/ and verifies that this manifest-pinned file records all 39 upstream FITS/JSON archive receipts. Re-hashing the 39 external upstream archive streams requires live network access to the recorded HTTPS endpoints.",
+  "frozen_data_siblings": [
+    {
+      "file": "desi_14exp_cframes.npz",
+      "bytes": 767401,
+      "sha256": "8a040cec72cd2b3e3014979f0e33b448b951229a688e515a27ec9492da911675"
+    },
+    {
+      "file": "desi_local_galaxy_controls.npz",
+      "bytes": 1457067,
+      "sha256": "ccac306a71c1b80cf9e1426885f6f4264338503bcdec559e3e78aab6384a38ed"
+    },
+    {
+      "file": "desi_sky_fiber_controls.npz",
+      "bytes": 622609,
+      "sha256": "9ac3aab7ebb442999d3aab172d92e9bc5bd4f94f84cfe89b7250a029b0639183"
+    },
+    {
+      "file": "desi_target_coadd.npz",
+      "bytes": 230955,
+      "sha256": "350ede7f39b2605b96aae79edf10ecfe854fac4bbb2e0316c506851c7496edae"
+    },
+    {
+      "file": "gate_v0_live_receipts.json",
+      "bytes": 24406,
+      "sha256": "09466ff51d969135bad8ea97ae4d501aedb110abf8deb0ba7792fbc857f8cdb9"
+    },
+    {
+      "file": "imaging_cutouts.npz",
+      "bytes": 732438,
+      "sha256": "c53423851687a412c6c3ba73c03d9168db42267f052111bcebcba277a18f511c"
+    },
+    {
+      "file": "j0814_master_meta.json",
+      "bytes": 7539,
+      "sha256": "5b63286e6ff286acc6fd861e54f88cf70417cb76b6477a642022b6c01ef043e1"
+    },
+    {
+      "file": "sdss_target_and_controls.npz",
+      "bytes": 2036643,
+      "sha256": "379ec2d0e679286329c3bdea30b79b8dbc8600be35547677bdda2332dce26554"
+    }
+  ]
+}

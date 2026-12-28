@@ -1,0 +1,711 @@
+{
+  "audit_utc": "2026-12-27T16:42:24Z",
+  "target": {
+    "wisea_name": "WISEA J081452.91+340029.1",
+    "desi_targetid": "39632960101548185",
+    "ra_deg": 123.72049673031741,
+    "dec_deg": 34.00803512596729,
+    "sdss_plate_mjd_fiber": "9358-57749-0405"
+  },
+  "novelty_status": "UNREPORTED_IN_REACHABLE_SOURCES_PRIORITY_OPEN_CDS_AND_ADS",
+  "ned_object_lookup": {
+    "http_status": 200,
+    "preferred_name": "WISEA J081452.91+340029.1",
+    "obj_type": "G",
+    "redshift": 0.648711,
+    "refcode": "2024AJ....168...58D",
+    "note": "Cataloged foreground galaxy from DESI EDR (2024AJ....168...58D); no lens or multi-redshift designation."
+  },
+  "simbad_and_vizier_status": {
+    "status": "UNREACHABLE_AT_AUDIT_UTC",
+    "simbad_cds": "HTTP 404 on simbad.cds.unistra.fr & simbad.u-strasbg.fr; timeout on simbad.cfa.harvard.edu",
+    "vizier_cds_and_mirrors": "CDS TAP/NAOJ/CADC timed out; vizier.cfa.harvard.edu returned VOTable Error ('The database is not currently reachable')",
+    "policy_note": "Outage errors are explicitly recorded as UNREACHABLE and NEVER counted as negative evidence."
+  },
+  "desi_and_sdss_official_lens_vacs": [
+    {
+      "catalog": "DESI_SL_VAC_v1",
+      "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/strong-lensing/v1.0/desi-sl-vac-v1.fits",
+      "http_status": 200,
+      "bytes": 596160,
+      "error": null,
+      "sha256": "0fb81f2272635605244e0c024b8405219f30d60ed60b58c0ed3079c47d3139b0",
+      "n_rows": 2176,
+      "targetid_matches": 0,
+      "min_sep_arcsec": 3705.906,
+      "n_within_15as": 0,
+      "targetid_applicable": true
+    },
+    {
+      "catalog": "DESI_SingleFiberLens_I",
+      "url": "https://data.desi.lbl.gov/public/papers/gqp/single-fiber-lens/desi_single_fiber_strong_lens_vac.fits",
+      "http_status": 200,
+      "bytes": 3317760,
+      "error": null,
+      "sha256": "e90e4f0768d7ed3157741d3c080863e267eadb2523179264e1678551c41b85ca",
+      "n_rows": 4110,
+      "targetid_matches": 0,
+      "min_sep_arcsec": 4662.146,
+      "n_within_15as": 0,
+      "targetid_applicable": true
+    },
+    {
+      "catalog": "SDSS_eBOSS_SILO",
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/lensing/silo/v5_13_0/v5_13_0/1.0.1/silo_eboss_detections-1.0.1.fits",
+      "http_status": 200,
+      "bytes": 323112960,
+      "error": null,
+      "sha256": "27e8d96ec42c5aff658cedf5260dd06ce3cb20ebea505682fa8343237f013bf5",
+      "n_rows": 1551,
+      "targetid_matches": null,
+      "min_sep_arcsec": 11315.27,
+      "n_within_15as": 0,
+      "targetid_applicable": false
+    },
+    {
+      "catalog": "SDSS_eBOSS_ELG_Lens",
+      "url": "https://data.sdss.org/sas/dr17/eboss/spectro/lensing/elg/v1_0_1/eboss_elg_lens_catalog_v5_13_2.fits",
+      "http_status": 200,
+      "bytes": 28800,
+      "error": null,
+      "sha256": "ef64b5bcff477175303c94c313ef0afb32ebbaead2768cc139106e8eb47ff807",
+      "n_rows": 144,
+      "targetid_matches": null,
+      "min_sep_arcsec": 35499.901,
+      "n_within_15as": 0,
+      "targetid_applicable": false
+    }
+  ],
+  "zenodo_lens_catalogs_scanned": [
+    {
+      "source": "zenodo_20616755",
+      "file": "desi_single_fiber_strong_lens_vac_unique.fits",
+      "bytes": 3591360,
+      "sha256": "412c736dbe66709e9a27dde543b31bc557fa1cfdfa81653490d02d49d72b57e1",
+      "n_rows": 4089,
+      "tid_matches": 0,
+      "n_within_15as": 0,
+      "min_sep_as": 4662.146
+    },
+    {
+      "source": "zenodo_20601415",
+      "file": "storfer_2025_lens_candidates_UNIONS.csv",
+      "bytes": 182817,
+      "sha256": "86cdfe9e63c16e0ff735c9a98b75157db4d4b5fa823503bddfcf1379f649b65f",
+      "n_lines": 1347,
+      "hit_081452": false,
+      "hit_123_720": false
+    },
+    {
+      "source": "zenodo_14788014_DESI_SLF_I",
+      "file": "Lens-Foundry-I.zip",
+      "bytes": 15929588,
+      "sha256": "8d405ae4a0cada4dd033e8b65c5a807858af8bcb8a76af0d4939119d434b0548",
+      "text_files_scanned": 2,
+      "hits": []
+    }
+  ],
+  "arxiv_full_paper_scans_9_desi_lens_papers": [
+    {
+      "arxiv_id": "1906.00970",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 14,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2005.04730",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 15,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2110.00023",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 5,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2206.02764",
+      "src_status": 200,
+      "pdf_status": 200,
+      "hits": {},
+      "files_scanned": 1,
+      "src_is_pdf": true,
+      "pdf_pages": 11,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2508.20087",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 17,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2509.16033",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 3,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2509.18089",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 19,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2512.04275",
+      "src_status": 200,
+      "pdf_status": 200,
+      "hits": {},
+      "files_scanned": 1,
+      "src_is_pdf": true,
+      "pdf_pages": 25,
+      "anc_status": 404
+    },
+    {
+      "arxiv_id": "2611.07524",
+      "src_status": 200,
+      "pdf_status": null,
+      "hits": {},
+      "files_scanned": 5,
+      "anc_status": 404
+    }
+  ],
+  "arxiv_api_queries": [
+    {
+      "query": "all:\"0814+3400\" OR all:\"J0814+3400\" OR all:\"081452\" OR all:\"39632960101548185\" OR all:\"9358-57749-0405\"",
+      "http_status": 200,
+      "error": null,
+      "n_entries": 0,
+      "entries": []
+    },
+    {
+      "query": "all:\"J081452.91\" OR all:\"J081452.92\" OR all:\"123.7205\"",
+      "http_status": 200,
+      "error": null,
+      "n_entries": 0,
+      "entries": []
+    },
+    {
+      "query": "(ti:\"double source\" OR abs:\"double source\" OR abs:\"double-source\" OR abs:\"triple\" OR abs:\"two background\") AND all:DESI AND all:lens",
+      "http_status": 200,
+      "error": null,
+      "n_entries": 2,
+      "entries": [
+        {
+          "id": "http://arxiv.org/abs/2611.07524v1",
+          "published": "2026-11-05T06:36:10Z",
+          "title": "Confirming HSC strong lens candidates with DESI Spectroscopy. II. Analysis of 80 galaxy-scale systems with lens redshifts above 0.8",
+          "summary_snippet": "The total mass distribution of galaxies provides a sensitive probe of the fundamental physical processes governing galaxy evolution, including gas inflow/star formation, AGN/SN feedback, galaxy merging, and the nature of dark matter. State-"
+        },
+        {
+          "id": "http://arxiv.org/abs/2609.08573v1",
+          "published": "2026-09-08T11:07:15Z",
+          "title": "Harnessing stellar kinematics to constrain dark energy with the double-source-plane gravitational lens SDSS J0946+1006",
+          "summary_snippet": "SDSS J0946+1006 is an attractive target for measuring cosmological parameters through lens modelling. It is the best-studied galaxy-scale strong gravitational lens with multiple sources whose redshift separations are well-suited to constrai"
+        }
+      ]
+    }
+  ],
+  "crossref_queries": [
+    {
+      "query": "J081452.91+340029.1",
+      "http_status": 200,
+      "error": null,
+      "top_items": [
+        {
+          "doi": "10.1086/340029",
+          "year": 2001,
+          "title": "Self-Administered Questions by Telephone"
+        },
+        {
+          "doi": "10.1023/a:1010389825366",
+          "year": 2001,
+          "title": "Modeling and Optimization of Jet Milling"
+        },
+        {
+          "doi": "10.1016/j.aca.2022.340029",
+          "year": 2022,
+          "title": "Tetraphenylethylene-thiosemicarbazone based ultrafast, highly sensitive detection of hypochlorite in aqueous environments and dairy products"
+        },
+        {
+          "doi": "10.4324/9781843141266-34",
+          "year": 2006,
+          "title": "Manunza 91/56 Gilberti 91/57 Nonnis 91/58 Trotto 91/59 Cattivera 91/60 Seri 91/61 Gori 91/62 Casadio 91/63 Testa 91/64 Covitti 91/65 Zonetti 91/66 Simonetti 91/67 Dal Sasso 91/68"
+        },
+        {
+          "doi": "10.15215/aupress/9781897425909.092",
+          "year": 2011,
+          "title": "91"
+        }
+      ]
+    },
+    {
+      "query": "J0814+3400 lens",
+      "http_status": 200,
+      "error": null,
+      "top_items": [
+        {
+          "doi": "10.1080/03055698.2020.1749033",
+          "year": 2020,
+          "title": "A Chinese lens on children\u2019s learning dispositions"
+        },
+        {
+          "doi": "10.1007/978-3-642-16483-5_5282",
+          "year": 2011,
+          "title": "SHANK"
+        },
+        {
+          "doi": "10.1007/978-3-540-29678-2_5001",
+          "year": 2009,
+          "title": "Reflex"
+        },
+        {
+          "doi": "10.1007/978-0-387-92897-5_101336",
+          "year": 2013,
+          "title": "Superlubricity"
+        },
+        {
+          "doi": "10.1007/978-3-642-28753-4_201921",
+          "year": 2013,
+          "title": "Respondents"
+        }
+      ]
+    },
+    {
+      "query": "39632960101548185",
+      "http_status": 200,
+      "error": null,
+      "top_items": []
+    },
+    {
+      "query": "DESI double source plane lens",
+      "http_status": 200,
+      "error": null,
+      "top_items": [
+        {
+          "doi": "10.1093/mnras/stu1190",
+          "year": 2014,
+          "title": "Cosmological constraints from the double source plane lens SDSSJ0946+1006"
+        },
+        {
+          "doi": "10.2172/2006481",
+          "year": 2023,
+          "title": "Quarknet Project: Simulating Double-Source Plane Lenses and Einstein Rings for Domain Adaptation"
+        },
+        {
+          "doi": "10.1093/mnras/stag1382",
+          "year": 2026,
+          "title": "Microlensing of microlensing: effects of random stars on the double-source-plane gravitational lens"
+        },
+        {
+          "doi": "10.1007/springerreference_21555",
+          "year": null,
+          "title": "plane lens"
+        },
+        {
+          "doi": "10.5270/esa-bcveav8",
+          "year": null,
+          "title": "80079"
+        }
+      ]
+    }
+  ],
+  "openalex_queries": [
+    {
+      "query": "J081452.91+340029.1",
+      "http_status": 200,
+      "error": null,
+      "total_count": 0,
+      "top_items": []
+    },
+    {
+      "query": "J0814+3400",
+      "http_status": 200,
+      "error": null,
+      "total_count": 11,
+      "top_items": [
+        {
+          "id": "https://openalex.org/W2061616354",
+          "doi": "https://doi.org/10.1086/507069",
+          "year": 2006,
+          "title": "Quasars Probing Quasars. I. Optically Thick Absorbers near Luminous Quasars"
+        },
+        {
+          "id": "https://openalex.org/W4396688130",
+          "doi": "https://doi.org/10.1051/0004-6361/202348621",
+          "year": 2024,
+          "title": "Topology of Pulsar Profiles (ToPP): I. Graph theory method and classification of the EPN"
+        },
+        {
+          "id": "https://openalex.org/W2542011985",
+          "doi": "https://doi.org/10.3847/1538-4357/835/1/29",
+          "year": 2017,
+          "title": "A NEW ELECTRON-DENSITY MODEL FOR ESTIMATION OF PULSAR AND FRB DISTANCES"
+        },
+        {
+          "id": "https://openalex.org/W7166204538",
+          "doi": "https://doi.org/10.3847/1538-4357/ae7a4d",
+          "year": 2026,
+          "title": "X-Ray Variability of SDSS J000532.84+200717.4: From a Normal State to an X-Ray Weak State"
+        },
+        {
+          "id": "https://openalex.org/W3102867206",
+          "doi": "https://doi.org/10.1088/0067-0049/221/1/2",
+          "year": 2015,
+          "title": "THE KECK + MAGELLAN SURVEY FOR LYMAN LIMIT ABSORPTION. III. SAMPLE DEFINITION AND COLUMN DENSITY MEASUREMENTS"
+        }
+      ]
+    },
+    {
+      "query": "39632960101548185",
+      "http_status": 200,
+      "error": null,
+      "total_count": 0,
+      "top_items": []
+    },
+    {
+      "query": "DESI double source plane",
+      "http_status": 200,
+      "error": null,
+      "total_count": 5164,
+      "top_items": [
+        {
+          "id": "https://openalex.org/W7252449992",
+          "doi": "https://doi.org/10.5281/zenodo.25226306",
+          "year": 2026,
+          "title": "DESI-043.5347-28.7960 (Lens17): A Candidate High-Redshift Double-Source-Plane Strong Gravitational Lens (z_l = 0.62217, z_s1 = 3.65519, z_s2 = 4.90587) in ESO VLT/MUSE Archival Cub"
+        },
+        {
+          "id": "https://openalex.org/W4295103007",
+          "doi": "https://doi.org/10.2172/1887254",
+          "year": 2022,
+          "title": "A Spectroscopic Road Map for Cosmic Frontier: DESI, DESI-II, Stage-5"
+        },
+        {
+          "id": "https://openalex.org/W4403299847",
+          "doi": "https://doi.org/10.1088/1475-7516/2024/10/035",
+          "year": 2024,
+          "title": "Robust preference for Dynamical Dark Energy in DESI BAO and SN measurements"
+        },
+        {
+          "id": "https://openalex.org/W2944243161",
+          "doi": "https://doi.org/10.1088/1538-3873/ab15c2",
+          "year": 2019,
+          "title": "The DESI Fiber View Camera System"
+        },
+        {
+          "id": "https://openalex.org/W4406961541",
+          "doi": "https://doi.org/10.1088/1475-7516/2025/08/067",
+          "year": 2025,
+          "title": "Line-of-sight effects on double source plane lenses"
+        }
+      ]
+    }
+  ],
+  "openalex_j0814_3400_all11_vetted_unrelated": [
+    {
+      "id": "https://openalex.org/W2061616354",
+      "doi": "https://doi.org/10.1086/507069",
+      "year": 2006,
+      "title": "Quasars Probing Quasars. I. Optically Thick Absorbers near Luminous Quasars"
+    },
+    {
+      "id": "https://openalex.org/W4396688130",
+      "doi": "https://doi.org/10.1051/0004-6361/202348621",
+      "year": 2024,
+      "title": "Topology of Pulsar Profiles (ToPP): I. Graph theory method and classification of the EPN"
+    },
+    {
+      "id": "https://openalex.org/W2542011985",
+      "doi": "https://doi.org/10.3847/1538-4357/835/1/29",
+      "year": 2017,
+      "title": "A NEW ELECTRON-DENSITY MODEL FOR ESTIMATION OF PULSAR AND FRB DISTANCES"
+    },
+    {
+      "id": "https://openalex.org/W7166204538",
+      "doi": "https://doi.org/10.3847/1538-4357/ae7a4d",
+      "year": 2026,
+      "title": "X-Ray Variability of SDSS J000532.84+200717.4: From a Normal State to an X-Ray Weak State"
+    },
+    {
+      "id": "https://openalex.org/W3102867206",
+      "doi": "https://doi.org/10.1088/0067-0049/221/1/2",
+      "year": 2015,
+      "title": "THE KECK + MAGELLAN SURVEY FOR LYMAN LIMIT ABSORPTION. III. SAMPLE DEFINITION AND COLUMN DENSITY MEASUREMENTS"
+    },
+    {
+      "id": "https://openalex.org/W1995863683",
+      "doi": "https://doi.org/10.1086/321782",
+      "year": 2001,
+      "title": "A Quantitative Evaluation of Potential Radio Identifications for 3EG EGRET Sources"
+    },
+    {
+      "id": "https://openalex.org/W3204837384",
+      "doi": "https://doi.org/10.3390/universe7100372",
+      "year": 2021,
+      "title": "A New Sample of Gamma-Ray Emitting Jetted Active Galactic Nuclei - Preliminary Results"
+    },
+    {
+      "id": "https://openalex.org/W2717243574",
+      "doi": "https://doi.org/10.48550/arxiv.1706.05407",
+      "year": 2017,
+      "title": "On the absence of pulses from pulsars"
+    },
+    {
+      "id": "https://openalex.org/W4308444651",
+      "doi": "https://doi.org/10.3390/universe8110587",
+      "year": 2022,
+      "title": "A New Sample of Gamma-Ray Emitting Jetted Active Galactic Nuclei"
+    },
+    {
+      "id": "https://openalex.org/W7254366593",
+      "doi": "https://doi.org/10.48550/arxiv.2612.40576",
+      "year": 2026,
+      "title": "The gamma-ray source catalog from ten years of DAMPE observations"
+    },
+    {
+      "id": "https://openalex.org/W1834367722",
+      "doi": "https://doi.org/10.5282/edoc.3087",
+      "year": 2005,
+      "title": "Unification of radio-loud AGN"
+    }
+  ],
+  "datacite_queries": [
+    {
+      "query": "J081452.91+340029.1",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    },
+    {
+      "query": "39632960101548185",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    },
+    {
+      "query": "J0814+3400",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    }
+  ],
+  "zenodo_api_queries": [
+    {
+      "query": "\"J081452\"",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    },
+    {
+      "query": "\"39632960101548185\"",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    },
+    {
+      "query": "\"J0814+3400\"",
+      "http_status": 200,
+      "error": null,
+      "total": 0,
+      "items": []
+    },
+    {
+      "query": "\"DESI\" \"strong lens\"",
+      "http_status": 200,
+      "error": null,
+      "total": 6273,
+      "items": [
+        {
+          "id": 14788014,
+          "doi": "10.5281/zenodo.14788014",
+          "date": "2025-02-04",
+          "title": "DESI Strong Lens Foundry I: HST Observations and Modeling with GIGA-Lens"
+        },
+        {
+          "id": 15489098,
+          "doi": "10.5281/zenodo.15489098",
+          "date": "2025-05-22",
+          "title": "DESI Strong Lens Foundry III: Keck Spectroscopy for Strong Lenses Discovered Using Residual Neural Networks"
+        },
+        {
+          "id": 20601415,
+          "doi": "10.5281/zenodo.20601415",
+          "date": "2026-06-08",
+          "title": "Data for Gravitational Lenses in UNIONS and Euclid (GLUE) I: A Search for Strong Gravitational Lenses in UNIONS with Subaru, CFHT, and Pan-STARRS Data"
+        },
+        {
+          "id": 19654904,
+          "doi": "10.5281/zenodo.19654904",
+          "date": "2026-11-12",
+          "title": "Euclid DR1 Strong Lens Catalogue (ECLIPSE)"
+        },
+        {
+          "id": 24468442,
+          "doi": "10.5281/zenodo.24468442",
+          "date": "2026-11-23",
+          "title": "HUJIAN0000/late-time-distance-probes: v1.0.0: Reproducibility archive for \"Comparing Luminosity-Distance Indicators with Strong-Lens Time Delays and BAO\""
+        }
+      ]
+    }
+  ],
+  "skydex_llms_txt": {
+    "service": "SkyDex_llms_txt",
+    "http_status": 200,
+    "error": null,
+    "llms_txt_bytes": 980856,
+    "token_hits_in_llms_txt": {
+      "081452": false,
+      "0814+3400": false,
+      "39632960101548185": false,
+      "9358-57749-0405": false,
+      "123.7205": false
+    },
+    "checked_lens_urls_count": 20,
+    "checked_lens_urls": {
+      "https://skydex.org/6dfgs-wrong-quasar-redshifts": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/6dfgs-wrong-quasar-redshifts.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/archival-tnos-matched-to-rubin-designations": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/archival-tnos-matched-to-rubin-designations.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/bd-38-3383-eclipse-timing-triples": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/bd-38-3383-eclipse-timing-triples.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/compact-hierarchical-triples-tess-gaia-dr4": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/compact-hierarchical-triples-tess-gaia-dr4.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/compact-triples-gaia-dr4-eclipse-timing": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/compact-triples-gaia-dr4-eclipse-timing.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/cross-dataset-self-lensing-bh-null": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/cross-dataset-self-lensing-bh-null.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/decam-desi-south-two-edgeon-einstein-spirals": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/decam-desi-south-two-edgeon-einstein-spirals.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-2305843022006328308": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-2305843022006328308.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-dr1-81-laser-candidates-forensic-audit": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-dr1-81-laser-candidates-forensic-audit.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-dr1-asteroids-in-fibres": {
+        "http_status": 200,
+        "matched_tokens": []
+      },
+      "https://skydex.org/desi-dr1-asteroids-in-fibres.md": {
+        "http_status": 200,
+        "matched_tokens": []
+      }
+    },
+    "checked_pages_scope_note": "20 checked URLs represent 10 distinct SkyDex findings fetched as HTML and Markdown pairs (covering strong lenses, asteroids, and stellar triples), not 20 separate lens findings."
+  },
+  "skydex_github_tree": {
+    "total_blobs": 43476,
+    "direct_0814_paths": [
+      "findings/assets/roman-1020-j2228142-081432/j2228142-081432-01.webp",
+      "findings/assets/ucac4-237-008148-flyby-corrected-for-companion/motion.webp",
+      "findings/code/roman-1020-j2228142-081432/J222814.2-081432-models.json",
+      "findings/code/roman-1020-j2228142-081432/J222814.2-081432.csv",
+      "findings/code/roman-1020-j2228142-081432/J222814.2-081432.psv",
+      "findings/code/roman-1020-j2228142-081432/catalog.csv",
+      "findings/code/roman-1020-j2228142-081432/images.csv",
+      "findings/code/roman-1020-j2228142-081432/verify.py",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/README.md",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/draws.csv",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/fetch.py",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/galaxy.py",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/output.txt",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/reproduce.py",
+      "findings/code/ucac4-237-008148-flyby-corrected-for-companion/visits.csv",
+      "findings/roman-1020-j2228142-081432.md",
+      "findings/ucac4-237-008148-flyby-corrected-for-companion.md"
+    ],
+    "note": "All 0814 paths on SkyDex belong to unrelated objects (Roman J222814.2-081432 and UCAC4 237-008148).",
+    "scope_note": "GitHub tree API path-name inventory across 43,476 repository blobs (not a full blob-content scan); 17 paths containing '0814' belong to two unrelated objects (Roman J222814.2-081432 and UCAC4 237-008148).",
+    "n_0814_paths": 17,
+    "n_unrelated_0814_objects": 2
+  },
+  "space_imaging_coverage": {
+    "euclid_q1_mer_15as": {
+      "http_status": 200,
+      "error": null,
+      "n_rows": 0,
+      "rows": []
+    },
+    "mast_note": "Euclid Q1 MER 15-arcsec catalog cone returned 0 rows (catalog cone only; does not independently certify sky footprint); MAST CAOM API timed out locally and ESA HST/JWST TAP returned 400/404. No high-resolution space image is verified in this bundle; footprint and exposure receipts are required before claiming complete space-archive non-coverage.",
+    "verified_high_res_space_image": false
+  },
+  "ads_api_status": {
+    "status": "UNAUTHENTICATED_HTTP_401",
+    "http_status": 401,
+    "endpoint": "https://api.adsabs.harvard.edu/v1/search/query",
+    "counted_as_negative_evidence": false,
+    "refresh_required": true,
+    "policy_note": "Unauthenticated NASA ADS API returned HTTP 401 during the 2026-12-27T16:42Z live sweep; NEVER counted as negative evidence and requires authenticated refresh before external submission."
+  }
+}
